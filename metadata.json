@@ -1,0 +1,6 @@
+{
+  "name": "Google Pay Clone",
+  "description": "A high-fidelity interactive Google Pay clone featuring peer-to-peer P2P money transfers, simulated UPI transactions, wallet balance management, secure mock auth, contact searching, and detailed transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
